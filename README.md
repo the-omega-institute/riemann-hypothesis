@@ -2,6 +2,8 @@
 
 The current primary repository for the community-maintained Lean proof is [leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis). This repository remains the reproducible replay archive for Alpöge’s original release.
 
+The compact edition of Alpöge’s proof is also available in trureturing. Use `import D5.S3.Zeros.GRH` to access Mathlib’s `RiemannHypothesis` and the four companion theorems about the Riemann zeta function and Dirichlet L-functions. [D5 entry](https://github.com/the-omega-institute/trureturing/blob/a19094368d5f93838c5f275a589d5846b7818580/D5/S3/Zeros/GRH.lean) · [Frozen declarations](https://github.com/the-omega-institute/trureturing/blob/a19094368d5f93838c5f275a589d5846b7818580/Golden/Frozen/state/D5/S3/Zeros/GRH.lean.json)
+
 Levent Alpöge proved the Riemann hypothesis in Lean. His library also contains results on zeros of Dirichlet L-functions. **The Omega Institute builds and distributes that source in reusable pieces so others can check it on their own machines.** Deicyde mirrored the original archive and supplied the independent Comparator challenge. The proof declarations are in `src/Main.lean`. [Author’s announcement](https://alpo.ge/remark.pdf) · [Upstream verification project](https://github.com/Deicyde/riemann-hypothesis) · [Main.lean](src/Main.lean)
 
 ## Companion book
